@@ -4,7 +4,19 @@ import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
 import styles from "./SkillsScroll.module.css";
 
-const serviceBlocks = [
+type Keyword = {
+  label: string;
+  offset: number;
+};
+
+type ServiceBlockData = {
+  label: string;
+  heading: string;
+  description: string;
+  keywords: readonly Keyword[];
+};
+
+const serviceBlocks: readonly ServiceBlockData[] = [
   {
     label: "01 — SaaS Platforms",
     heading: "End-To-End Web Applications",
@@ -45,7 +57,7 @@ const serviceBlocks = [
   }
 ] as const;
 
-type ServiceBlockProps = (typeof serviceBlocks)[number];
+type ServiceBlockProps = ServiceBlockData;
 
 type KeywordListProps = {
   keywords: readonly {
