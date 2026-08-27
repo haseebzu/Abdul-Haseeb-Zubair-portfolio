@@ -1,0 +1,191 @@
+.intro {
+  max-width: 40rem;
+  margin: 1.1rem auto 0;
+  text-align: center;
+  color: var(--color-grey-mid);
+  line-height: 1.8;
+}
+
+.timeline {
+  position: relative;
+  margin: 3.25rem auto 0;
+  width: min(1100px, 100%);
+  padding-bottom: 0.5rem;
+}
+
+.line {
+  position: absolute;
+  left: 50%;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  width: 2px;
+  transform: translateX(-50%);
+  background: rgba(255, 255, 255, 0.15);
+}
+
+.stepRow {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 4.5rem minmax(0, 1fr);
+  align-items: center;
+  min-height: 9.5rem;
+}
+
+.stepColumnLeft,
+.stepColumnRight {
+  display: flex;
+}
+
+.stepColumnLeft {
+  justify-content: flex-end;
+  padding-right: 2rem;
+}
+
+.stepColumnRight {
+  justify-content: flex-start;
+  padding-left: 2rem;
+}
+
+.centerTrack {
+  position: relative;
+  display: flex;
+  justify-content: center;
+}
+
+.node {
+  position: relative;
+  z-index: 2;
+  width: 0.85rem;
+  height: 0.85rem;
+  border-radius: 999px;
+  border: 2px solid rgba(255, 255, 255, 0.26);
+  background: #141414;
+}
+
+.nodeHighlighted {
+  width: 1.1rem;
+  height: 1.1rem;
+  border-color: rgba(255, 255, 255, 0.95);
+  background: #ffffff;
+  box-shadow: 0 0 0 0.3rem rgba(255, 255, 255, 0.08);
+}
+
+.stepCard {
+  width: min(27rem, 100%);
+  display: grid;
+  gap: 0.72rem;
+}
+
+.stepCardHighlighted {
+  padding: 1.25rem 1.35rem;
+  border-radius: 1.5rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #141414;
+}
+
+.iconBadge {
+  width: 3rem;
+  height: 3rem;
+  display: grid;
+  place-items: center;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background: #1c1c1c;
+  color: var(--color-white);
+}
+
+.stepCardHighlighted .iconBadge {
+  width: 3.35rem;
+  height: 3.35rem;
+  background: rgba(255, 255, 255, 0.06);
+}
+
+.stepNumber {
+  color: var(--color-grey-mid);
+  font-size: 0.74rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+}
+
+.stepTitle {
+  margin: 0;
+  color: var(--color-white);
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(1.35rem, 2vw, 1.9rem);
+  line-height: 0.98;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  max-width: 12ch;
+}
+
+.stepBody {
+  margin: 0;
+  color: #a8a29b;
+  line-height: 1.72;
+  max-width: 31ch;
+}
+
+.outro {
+  max-width: 44rem;
+  margin: 2.4rem auto 0;
+  text-align: center;
+  color: var(--color-grey-mid);
+  line-height: 1.8;
+}
+
+.flow {
+  margin-top: 1rem;
+  font-size: 0.84rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 900px) {
+  .timeline {
+    margin-top: 2.5rem;
+  }
+
+  .line {
+    left: 1rem;
+    transform: none;
+  }
+
+  .stepRow {
+    grid-template-columns: 2rem minmax(0, 1fr);
+    gap: 1rem;
+    min-height: auto;
+    padding: 0.55rem 0 1.1rem;
+  }
+
+  .centerTrack {
+    grid-column: 1;
+    grid-row: 1;
+    justify-content: flex-start;
+  }
+
+  .stepColumnLeft,
+  .stepColumnRight {
+    grid-column: 2;
+    grid-row: 1;
+    justify-content: flex-start;
+    padding: 0;
+  }
+
+  .stepRowLeft .stepColumnRight,
+  .stepRowRight .stepColumnLeft {
+    display: none;
+  }
+
+  .stepCard {
+    width: 100%;
+  }
+
+  .stepCardHighlighted {
+    border-radius: 1.3rem;
+  }
+
+  .stepTitle,
+  .stepBody {
+    max-width: none;
+  }
+}

@@ -1,0 +1,94 @@
+.shell {
+  margin-top: 2rem;
+  display: grid;
+  gap: 0.35rem;
+}
+
+.row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.35rem;
+}
+
+.tile {
+  position: relative;
+  min-height: 18rem;
+  overflow: hidden;
+  border-radius: 1.1rem;
+}
+
+.textTile {
+  padding: 1.45rem;
+  border: 1px solid var(--color-grey-border);
+  background: #141414;
+}
+
+.photoTile {
+  background: #0b0b0b;
+}
+
+.photo {
+  object-fit: cover;
+  filter: grayscale(1) contrast(1.08) brightness(0.72);
+  transform: scale(1.06);
+}
+
+.index {
+  font-size: 0.78rem;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+  color: var(--color-grey-mid);
+}
+
+.title {
+  margin: 0.85rem 0;
+  color: var(--color-white);
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(1.65rem, 2.2vw, 2.3rem);
+  line-height: 0.96;
+  text-transform: uppercase;
+  letter-spacing: 0.02em;
+  max-width: 8ch;
+}
+
+.body {
+  margin: 0;
+  color: #a8a29b;
+  font-size: 0.98rem;
+  line-height: 1.72;
+  max-width: 30ch;
+}
+
+@media (max-width: 1100px) {
+  .row {
+    grid-template-columns: 1fr;
+  }
+
+  .tile {
+    min-height: 16rem;
+  }
+
+  .photoTile {
+    aspect-ratio: 16 / 10;
+    min-height: auto;
+  }
+}
+
+@media (max-width: 767px) {
+  .tile {
+    min-height: auto;
+  }
+
+  .textTile {
+    padding: 1.2rem 1.05rem;
+  }
+
+  .photoTile {
+    aspect-ratio: 4 / 3;
+  }
+
+  .title,
+  .body {
+    max-width: none;
+  }
+}

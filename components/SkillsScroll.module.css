@@ -1,0 +1,115 @@
+.sectionBody {
+  display: grid;
+  gap: clamp(4rem, 8vw, 7rem);
+  margin-top: 2.5rem;
+}
+
+.block {
+  display: grid;
+  grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
+  gap: clamp(2rem, 6vw, 6rem);
+  min-height: 130vh;
+  padding-top: 1rem;
+  border-top: 1px solid var(--color-grey-border);
+}
+
+.stickyInner {
+  position: sticky;
+  top: 7rem;
+  max-width: 31rem;
+  display: grid;
+  gap: 1rem;
+}
+
+.kicker {
+  margin: 0;
+  color: var(--color-grey-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 0.78rem;
+}
+
+.title {
+  margin: 0;
+  color: var(--color-white);
+  font-family: var(--font-display), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  line-height: 0.98;
+  font-size: clamp(2rem, 4vw, 3rem);
+}
+
+.copy {
+  margin: 0;
+  color: var(--color-grey-mid);
+  line-height: 1.9;
+  font-size: 1rem;
+}
+
+.keywordsColumn {
+  position: relative;
+  min-height: 100%;
+  padding-left: clamp(1.5rem, 4vw, 3rem);
+}
+
+.divider {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: rgba(255, 255, 255, 0.16);
+}
+
+.keywordsList {
+  display: grid;
+  align-content: start;
+  gap: clamp(1.4rem, 2.6vw, 2.7rem);
+  padding-top: 5vh;
+  padding-bottom: 14vh;
+  justify-items: start;
+}
+
+.keywordItem {
+  width: min(100%, 28rem);
+  color: var(--color-white);
+  font-family: var(--font-display), sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  line-height: 0.94;
+  font-size: clamp(1.65rem, 3vw, 3rem);
+  will-change: transform, opacity;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .block {
+    grid-template-columns: 1fr;
+    min-height: auto;
+    gap: 2rem;
+    padding-top: 0;
+  }
+
+  .stickyInner {
+    position: static;
+    max-width: none;
+  }
+
+  .keywordsColumn {
+    padding-left: 0;
+  }
+
+  .divider {
+    display: none;
+  }
+
+  .keywordsList {
+    gap: 1rem;
+    padding: 0;
+  }
+
+  .keywordItem {
+    margin-left: 0 !important;
+    font-size: clamp(1.1rem, 7vw, 1.8rem);
+  }
+}

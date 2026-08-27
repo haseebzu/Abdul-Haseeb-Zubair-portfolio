@@ -1,0 +1,277 @@
+.section {
+  position: relative;
+  min-height: 320vh;
+  overflow: clip;
+}
+
+.backgroundWord {
+  position: absolute;
+  inset: 9rem 0 auto;
+  text-align: center;
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(8rem, 20vw, 20rem);
+  line-height: 0.84;
+  letter-spacing: 0.03em;
+  color: #1c1c1c;
+  opacity: 0.62;
+  pointer-events: none;
+  user-select: none;
+}
+
+.scrollStage {
+  position: relative;
+  min-height: 320vh;
+}
+
+.stickyFrame {
+  position: sticky;
+  top: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+
+.layout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: minmax(0, 29rem) minmax(0, 1fr);
+  gap: 4rem;
+  align-items: center;
+}
+
+.leftColumn {
+  align-self: center;
+}
+
+.leftColumn :global(.section-heading) {
+  margin-bottom: 1.8rem;
+}
+
+.leftColumn :global(.headline-stack h2) {
+  font-size: clamp(1.85rem, 4vw, 3.5rem);
+  max-width: 7.2ch;
+}
+
+.leftColumn :global(.headline-stack__accent) {
+  font-size: clamp(0.95rem, 1.8vw, 1.45rem);
+  max-width: 13ch;
+  line-height: 1.18;
+}
+
+.copyBlock {
+  display: grid;
+  gap: 1.3rem;
+  max-width: 31rem;
+}
+
+.rightColumn {
+  position: relative;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  min-height: 48rem;
+}
+
+.peekCard {
+  position: absolute;
+  width: min(100%, 50rem);
+  min-height: 39rem;
+  border-radius: 2rem;
+  box-shadow: 0 28px 54px -36px rgba(0, 0, 0, 0.55);
+}
+
+.problemCard {
+  position: relative;
+  width: min(100%, 50rem);
+  min-height: 39rem;
+  display: flex;
+  flex-direction: column;
+  padding: 2.45rem 2.65rem;
+  border-radius: 2rem;
+  box-shadow: 0 32px 70px -42px rgba(0, 0, 0, 0.58);
+  transform-origin: center center;
+  overflow: hidden;
+}
+
+.problemCardDark {
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  background:
+    radial-gradient(circle at top right, rgba(255, 255, 255, 0.08), transparent 34%),
+    #141414;
+}
+
+.problemCardLight {
+  border: 1px solid rgba(11, 11, 11, 0.08);
+  background:
+    radial-gradient(circle at top right, rgba(0, 0, 0, 0.05), transparent 34%),
+    #ffffff;
+}
+
+.cardInner {
+  position: relative;
+  z-index: 1;
+  min-height: 100%;
+  display: flex;
+  flex-direction: column;
+}
+
+.cardGlow {
+  position: absolute;
+  right: -4rem;
+  bottom: -4rem;
+  width: 14rem;
+  height: 14rem;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.08), transparent 65%);
+  pointer-events: none;
+}
+
+.problemCardLight .cardGlow {
+  background: radial-gradient(circle, rgba(0, 0, 0, 0.08), transparent 65%);
+}
+
+.cardNumber {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 2rem;
+  padding: 0 0.7rem;
+  border-radius: 999px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  background: rgba(255, 255, 255, 0.08);
+  color: var(--color-grey-mid);
+}
+
+.cardTitle {
+  position: relative;
+  z-index: 1;
+  margin: 1.15rem 0 0;
+  color: var(--color-white);
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(2.4rem, 3.4vw, 3.55rem);
+  line-height: 0.96;
+  text-transform: uppercase;
+  max-width: 13ch;
+  word-break: normal;
+  overflow-wrap: normal;
+}
+
+.cardBody {
+  position: relative;
+  z-index: 1;
+  margin: 1.5rem 0 0;
+  color: #a8a29b;
+  font-size: 1.08rem;
+  line-height: 1.75;
+  max-width: 30ch;
+}
+
+.cardFooter {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  gap: 1rem;
+  margin-top: auto;
+  padding-top: 2.5rem;
+}
+
+.cardTag {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2rem;
+  padding: 0 0.85rem;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.08);
+  color: rgba(255, 255, 255, 0.82);
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.cardGhost {
+  color: rgba(255, 255, 255, 0.2);
+  font-family: var(--font-display), sans-serif;
+  font-size: clamp(4rem, 7vw, 5.8rem);
+  line-height: 0.82;
+}
+
+.problemCardLight .cardNumber {
+  background: rgba(11, 11, 11, 0.06);
+  color: rgba(11, 11, 11, 0.48);
+}
+
+.problemCardLight .cardTitle {
+  color: var(--color-black);
+}
+
+.problemCardLight .cardBody {
+  color: rgba(11, 11, 11, 0.66);
+}
+
+.problemCardLight .cardTag {
+  background: rgba(11, 11, 11, 0.06);
+  color: rgba(11, 11, 11, 0.78);
+}
+
+.problemCardLight .cardGhost {
+  color: rgba(11, 11, 11, 0.14);
+}
+
+.mobileLayout {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  gap: 2rem;
+}
+
+.mobileCards {
+  display: grid;
+  gap: 1rem;
+}
+
+@media (max-width: 899px) {
+  .section {
+    min-height: auto;
+  }
+
+  .backgroundWord {
+    display: none;
+  }
+
+  .scrollStage,
+  .stickyFrame {
+    min-height: auto;
+    position: static;
+  }
+
+  .problemCard {
+    width: 100%;
+    min-height: 0;
+    padding: 1.4rem;
+    transform: none !important;
+  }
+
+  .cardTitle {
+    font-size: 2rem;
+    max-width: none;
+  }
+
+  .cardBody {
+    max-width: none;
+  }
+
+  .cardFooter {
+    padding-top: 1.8rem;
+  }
+}

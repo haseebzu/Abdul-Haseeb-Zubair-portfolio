@@ -1,0 +1,42 @@
+import Link from "next/link";
+
+export function Footer() {
+  return (
+    <footer className="footer">
+      <div className="container footer__inner">
+        <div>
+          <Link href="/" className="wordmark footer__wordmark">
+            Abdul Haseeb
+          </Link>
+          <p className="footer__copy">Custom Business Software & AI Solutions</p>
+          <p className="footer__standout">
+            Build better systems. Make better use of your data.
+          </p>
+        </div>
+        <div className="footer__group">
+          <a href="/#work">Work</a>
+          <a href="/#about">About</a>
+          <a href="/#services">Services</a>
+          <a href="/#contact">Contact</a>
+        </div>
+        <div className="footer__group">
+          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a href="https://github.com" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+          <a href="https://www.upwork.com" target="_blank" rel="noreferrer">
+            Upwork
+          </a>
+        </div>
+        <div className="footer__group footer__group--right">
+          <a href="mailto:abdulhaseebzubair666@gmail.com">
+            abdulhaseebzubair666@gmail.com
+          </a>
+          <p>© 2026 Abdul Haseeb. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
