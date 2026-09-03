@@ -28,29 +28,29 @@ const featuredProjects = [
   },
   {
     id: "03",
-    title: "Procurement SaaS",
-    tags: ["B2B SaaS", "Complex Business Logic"],
-    href: "/work/procurement-saas-platform",
-    image: "/images/featured-project-3.svg",
-    alt: "Project mockup for a procurement SaaS platform with workflow and dashboard views",
+    title: "InsightLens",
+    tags: ["AI Analytics", "Business Intelligence"],
+    href: "/work/insightlens",
+    image: "/images/insighttt.svg",
+    alt: "Project mockup for InsightLens, an AI-powered business analytics platform with verified insights and dashboards",
     className: styles.cardThree
   },
   {
     id: "04",
-    title: "Company Internal Brain",
-    tags: ["RAG", "AI Knowledge System"],
-    href: "/work/company-internal-brain",
-    image: "/images/featured-project-4.svg",
-    alt: "Project mockup for an AI knowledge system interface with source-backed answers",
+    title: "ProcureSense AI",
+    tags: ["B2B SaaS", "Procurement Platform"],
+    href: "/work/procurement-saas-platform",
+    image: "/images/procuresense ai.svg",
+    alt: "Project mockup for ProcureSense AI, a procurement SaaS platform with workflow and dashboard views",
     className: styles.cardFour
   },
   {
     id: "05",
-    title: "AI Analytics Copilot",
-    tags: ["AI Analytics", "Business Intelligence"],
-    href: "/work/ai-analytics-copilot",
-    image: "/images/featured-project-5.svg",
-    alt: "Project mockup for an AI analytics copilot with charts and insight panels",
+    title: "KnowFlow",
+    tags: ["RAG", "AI Knowledge System"],
+    href: "/work/company-internal-brain",
+    image: "/images/KnowFLOWW.svg",
+    alt: "Project mockup for KnowFlow, an AI knowledge system with source-backed answers",
     className: styles.cardFive
   }
 ] as const;

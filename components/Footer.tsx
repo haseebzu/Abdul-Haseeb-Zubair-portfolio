@@ -20,13 +20,21 @@ export function Footer() {
           <a href="/#contact">Contact</a>
         </div>
         <div className="footer__group">
-          <a href="https://www.linkedin.com" target="_blank" rel="noreferrer">
+          <a
+            href="https://www.linkedin.com/in/abdul-haseeb-zubair-466684243/"
+            target="_blank"
+            rel="noreferrer"
+          >
             LinkedIn
           </a>
-          <a href="https://github.com" target="_blank" rel="noreferrer">
+          <a href="https://github.com/haseebzu" target="_blank" rel="noreferrer">
             GitHub
           </a>
-          <a href="https://www.upwork.com" target="_blank" rel="noreferrer">
+          <a
+            href="https://www.upwork.com/freelancers/~0158ccb65a064977ee?mp_source=share"
+            target="_blank"
+            rel="noreferrer"
+          >
             Upwork
           </a>
         </div>

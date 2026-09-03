@@ -34,6 +34,31 @@ export default function WorkDetailPage({ params }: WorkDetailPageProps) {
               <p className="section-label">{project.category}</p>
               <h1 className="detail-title">{project.name}</h1>
               <p className="detail-summary">{project.summary}</p>
+              {project.videoDemo || project.links.demo ? (
+                <div className="detail-actions detail-actions--hero">
+                  {project.videoDemo ? (
+                    project.videoDemo.externalUrl ? (
+                      <a
+                        href={project.videoDemo.externalUrl}
+                        className="button button--primary"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        Live Demo
+                      </a>
+                    ) : (
+                      <a href="#live-demo" className="button button--primary">
+                        Live Demo
+                      </a>
+                    )
+                  ) : null}
+                  {project.links.demo ? (
+                    <a href={project.links.demo} className="button button--primary">
+                      Live Demo
+                    </a>
+                  ) : null}
+                </div>
+              ) : null}
               {(project.client || project.location || project.status) ? (
                 <ul className="stack-list" style={{ marginTop: "1rem" }}>
                   {project.client ? <li>{project.client}</li> : null}
@@ -50,6 +75,35 @@ export default function WorkDetailPage({ params }: WorkDetailPageProps) {
               <strong>{project.year}</strong>
             </div>
           </div>
+
+          {project.videoDemo ? (
+            <section id="live-demo" className="project-demo" aria-labelledby="live-demo-title">
+              <div className="project-demo__heading">
+                <p className="section-label">Product Walkthrough</p>
+                <h2 id="live-demo-title">Live Demo</h2>
+              </div>
+              {project.videoDemo.embedUrl ? (
+                <iframe
+                  className="project-demo__video"
+                  src={project.videoDemo.embedUrl}
+                  title={project.videoDemo.title}
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  allowFullScreen
+                />
+              ) : (
+                <video
+                  className="project-demo__video"
+                  controls
+                  playsInline
+                  preload="metadata"
+                  aria-label={project.videoDemo.title}
+                >
+                  <source src={project.videoDemo.src} type="video/mp4" />
+                  Your browser does not support embedded video.
+                </video>
+              )}
+            </section>
+          ) : null}
 
           <div className="detail-grid">
             {caseStudy?.overview ? (
@@ -91,7 +145,7 @@ export default function WorkDetailPage({ params }: WorkDetailPageProps) {
             </article>
             {caseStudy?.lifecycle?.length ? (
               <article className="detail-panel detail-panel--wide">
-                <h2>Procurement Lifecycle</h2>
+                <h2>Product Workflow</h2>
                 <ul className="detail-flow-list">
                   {caseStudy.lifecycle.map((step) => (
                     <li key={step}>{step}</li>
@@ -253,18 +307,13 @@ export default function WorkDetailPage({ params }: WorkDetailPageProps) {
             ) : null}
           </div>
 
-          <div className="detail-actions">
-            {project.links.demo ? (
-              <a href={project.links.demo} className="button button--primary">
-                Live Demo
-              </a>
-            ) : null}
-            {project.links.github ? (
+          {project.links.github ? (
+            <div className="detail-actions">
               <a href={project.links.github} className="button button--secondary">
                 GitHub
               </a>
-            ) : null}
-          </div>
+            </div>
+          ) : null}
         </div>
       </section>
       <Footer />

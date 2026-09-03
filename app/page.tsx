@@ -8,7 +8,6 @@ import { Philosophy } from "@/components/Philosophy";
 import { ProblemFraming } from "@/components/ProblemFraming";
 import { ProjectGrid } from "@/components/ProjectGrid";
 import { Services } from "@/components/Services";
-import { StatsBar } from "@/components/StatsBar";
 import { Testimonial } from "@/components/Testimonial";
 import { ThinkingProcess } from "@/components/ThinkingProcess";
 
@@ -23,7 +22,6 @@ export default function HomePage() {
       <Services />
       <ThinkingProcess />
       <Testimonial />
-      <StatsBar />
       <FitQualifier />
       <FAQ />
       <FinalCTA />

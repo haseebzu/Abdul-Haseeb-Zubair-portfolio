@@ -33,7 +33,7 @@ const projects = [
     title: "Procurement SaaS",
     category: "B2B SaaS Platform",
     href: "/work/procurement-saas-platform",
-    image: "/images/featured-project-3.svg",
+    image: "/images/procuresense ai.svg",
     alt: "Placeholder mockup for a procurement SaaS product showing dashboards and workflow panels",
     className: styles.cardProcurement
   },
@@ -42,7 +42,7 @@ const projects = [
     title: "Company Internal Brain",
     category: "AI Knowledge System",
     href: "/work/company-internal-brain",
-    image: "/images/featured-project-4.svg",
+    image: "/images/KnowFLOWW.svg",
     alt: "Placeholder mockup for an AI knowledge system with document search and answer panels",
     className: styles.cardBrain
   },
@@ -51,7 +51,7 @@ const projects = [
     title: "AI Analytics Copilot",
     category: "AI Business Intelligence",
     href: "/work/ai-analytics-copilot",
-    image: "/images/featured-project-5.svg",
+    image: "/images/insighttt.svg",
     alt: "Placeholder mockup for an AI analytics copilot with charts and natural-language query panels",
     className: styles.cardAnalytics
   }
