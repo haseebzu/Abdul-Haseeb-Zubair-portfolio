@@ -75,9 +75,9 @@ export const projects: Project[] = [
     solution:
       "I designed OSD Apparels as two connected Next.js applications: a public business website for product discovery, services, certifications, blog content, and quotation requests, and a protected admin portal for managing enquiries, contacts, blog posts, testimonials, and site settings. The platform connects customer discovery with structured lead capture, file uploads, email communication, and internal follow-up.",
     impact:
-      "The project turns a traditional manufacturing website into a connected business system. Instead of letting enquiries live across emails and manual records, the business gets a structured workflow that supports customer acquisition, quotation requests, content management, and internal administration from one shared platform foundation.",
+      "The project turns a traditional manufacturing website into a connected business system, giving the business a structured workflow for customer acquisition, quotation requests, content management, and internal administration. The live site has 3,000+ Google search impressions and 1,000+ clicks.",
     highlights: [
-      "Public business website for products, services, capabilities, sustainability, certifications, testimonials, blog content, and contact flows",
+      "Live public website with 3,000+ Google search impressions and 1,000+ clicks, plus products, services, capabilities, sustainability, certifications, testimonials, blog content, and contact flows",
       "Structured enquiry and quotation system for apparel production requests",
       "Reference file upload handling for design, artwork, and manufacturing attachments",
       "Internal admin portal for quotes, contacts, blog posts, testimonials, and site settings",
@@ -430,7 +430,7 @@ Supabase -> PostgreSQL`
     problem:
       "Procurement operations involve vendors, RFQs, bids, contracts, purchase orders, invoices, reporting, and multiple levels of user access. When those activities are spread across spreadsheets, email, documents, and disconnected tools, visibility and consistency across the procurement lifecycle become much harder to maintain.",
     solution:
-      "I built ProcureSense AI as a full-stack platform with role-based portals for administrators, procurement officers, and vendors. The system covers vendor onboarding, RFQ management, bidding, vendor comparison, purchase orders, contracts, vendor invoices, invoice matching, dashboards, reporting, notifications, audit logs, and selected AI-assisted features such as chatbot support and spend-oriented analysis.",
+      "I built ProcureSense AI as a full-stack platform with role-based portals for administrators, procurement officers, and vendors. The system covers vendor onboarding, RFQ management, bidding, vendor comparison, purchase orders, contracts, vendor invoices, invoice matching, dashboards, reporting, notifications, audit logs, and AI-assisted features through a multi-provider LLM service layer.",
     impact:
       "The project demonstrates how a complex procurement lifecycle can be modeled as one structured business application instead of a collection of disconnected pages. It shows full-stack business software engineering across multi-tenancy, permissions, relational data, analytics, AI integration, and modular backend architecture.",
     highlights: [
@@ -439,6 +439,7 @@ Supabase -> PostgreSQL`
       "Purchase order, contract, vendor invoice, and invoice-matching modules connected to the same procurement lifecycle",
       "Dashboard and analytics interfaces for procurement activity and spend visibility",
       "AI-assisted capabilities including chatbot functionality and procurement-oriented analysis",
+      "Multi-provider LLM integration with OpenAI, Google Gemini and xAI Grok behind one service layer",
       "Audit logs, notifications, and scheduled reporting to support operational oversight",
       "JWT authentication, backend authorization, and PostgreSQL-backed relational modeling",
       "Testing and quality evaluation including coverage work and mutation testing with Stryker"
@@ -465,7 +466,9 @@ Supabase -> PostgreSQL`
       "PostgreSQL",
       "JWT",
       "bcrypt",
-      "Google Generative AI",
+      "OpenAI API",
+      "Google Gemini",
+      "xAI Grok",
       "Nodemailer",
       "Multer"
     ],
@@ -530,7 +533,12 @@ Supabase -> PostgreSQL`
         {
           title: "AI Chatbot",
           body:
-            "The platform includes chatbot functionality using generative AI to demonstrate how LLM-backed capabilities can live inside a larger business application."
+            "The platform includes chatbot functionality using a multi-provider LLM service layer to demonstrate how AI capabilities can live inside a larger business application."
+        },
+        {
+          title: "Multi-Provider LLM Integration",
+          body:
+            "OpenAI, Google Gemini, and xAI Grok providers can be switched behind one service layer without changing business logic."
         },
         {
           title: "Invoice Matching Assistance",
@@ -561,7 +569,7 @@ Supabase -> PostgreSQL`
           "bcryptjs",
           "Multer",
           "Nodemailer",
-          "Google Generative AI integration"
+          "Multi-provider LLM service layer with OpenAI, Google Gemini, and xAI Grok"
         ],
         database:
           "PostgreSQL is used as the core relational database to model strongly related procurement entities such as organizations, users, roles, vendors, RFQs, bids, contracts, purchase orders, and invoices.",
@@ -585,7 +593,7 @@ REST API
   ->
 Node.js / Express (Auth / Vendors / RFQs / Bids / Contracts / Purchase Orders / Invoices / Analytics / Notifications / Audit Logs)
   ->
-PostgreSQL + AI Provider + Email Service`
+PostgreSQL + Multi-Provider LLM Service + Email Service`
       },
       challenges: [
         {

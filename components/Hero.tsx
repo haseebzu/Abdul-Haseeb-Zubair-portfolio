@@ -9,6 +9,7 @@ import { BookCallButton } from "@/components/BookCallButton";
 const navItems = [
   { href: "#work", label: "Work", id: "work" },
   { href: "#about", label: "About", id: "about" },
+  { href: "#experience", label: "Experience", id: "experience" },
   { href: "#services", label: "Services", id: "services" },
   { href: "#contact", label: "Contact", id: "contact" }
 ] as const;

@@ -9,9 +9,9 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Abdul Haseeb | Custom Business Software & AI Solutions",
+  title: "Abdul Haseeb Zubair | Full-Stack Engineer (Next.js, Node.js, Python, AI)",
   description:
-    "Portfolio site for Abdul Haseeb, a full-stack engineer building custom business software, SaaS platforms, and AI-powered applications."
+    "Abdul Haseeb Zubair is a full-stack engineer with 2 years of experience building SaaS, business software, and AI applications with Next.js, React, Node.js, Python (FastAPI), OpenAI, Gemini, and Grok. Available for remote roles."
 };
 
 export default function RootLayout({

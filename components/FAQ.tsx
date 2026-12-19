@@ -8,44 +8,34 @@ import { Reveal } from "@/components/Reveal";
 
 const faqs = [
   {
-    question: "What types of projects do you take on?",
+    question: "What kind of role are you looking for?",
     answer:
-      "I focus on custom business software, SaaS platforms, and AI-powered applications. That includes customer and admin portals, dashboards, management systems, B2B products, knowledge systems, and AI analytics tools."
+      "Remote full-stack roles, full-time or contract, on Next.js / React / Node.js / Python products; especially strong where a product needs AI features such as RAG search, document Q&A, and LLM workflows."
   },
   {
-    question: "Can you build an entire application?",
+    question: "When can you start, and which hours can you work?",
     answer:
-      "Yes. I work across frontend development, backend APIs, databases, application architecture, and AI integration, so I can build complete web applications rather than only isolated features."
+      "Available immediately; based in Pakistan (GMT+5); full UK business hours, or US Eastern hours when needed."
   },
   {
-    question: "Can you add AI to an existing application?",
+    question: "Can you own a feature from design to production?",
     answer:
-      "Yes, where AI provides a meaningful benefit. That can include document-based assistants, semantic search, natural-language interfaces, analytics copilots, and other LLM-powered workflows."
+      "Yes: end-to-end delivery in a product team at Weteck; built OSD Apparels and OUTFITIT alone, from Figma and database design to APIs, admin portals, and deployment."
   },
   {
-    question: "Do you only work on AI projects?",
+    question: "Which AI and LLM work have you actually shipped?",
     answer:
-      "No. AI is one capability I can bring to a project. Many business problems are better solved with well-designed conventional software, and AI should only be introduced where it creates real value."
+      "KnowFlow (RAG with source citations, FastAPI, Qdrant, embeddings); InsightLens (LLM only explains numbers computed by tested code); ProcureSense AI (OpenAI, Google Gemini, and xAI Grok behind one service layer)."
   },
   {
-    question: "How much does a project cost?",
+    question: "How do you work in a remote team?",
     answer:
-      "Cost depends on scope, complexity, and requirements. After understanding the project properly, I can define the scope and provide an estimate that fits the actual work."
+      "Clear written updates, recorded walkthroughs, code reviews, and pull requests on GitHub, with ownership without daily supervision."
   },
   {
-    question: "How long does development take?",
+    question: "Do you still take freelance projects?",
     answer:
-      "That depends on the size of the system. Smaller, clearly defined applications can take several weeks, while larger business systems and SaaS products require longer development cycles."
-  },
-  {
-    question: "Can we start with a smaller version first?",
-    answer:
-      "Yes. For larger ideas, defining a focused first version is often the best way to validate the core product before investing in additional functionality."
-  },
-  {
-    question: "Do you work internationally?",
-    answer:
-      "Yes. I'm based in Pakistan and available for remote projects with businesses and founders internationally."
+      "Yes, for custom business software, SaaS, and AI apps; book a call or email, and I reply within 24 hours."
   }
 ];
 
@@ -58,8 +48,8 @@ export function FAQ() {
         <Reveal>
           <SectionHeading
             label="FAQ"
-            title="Questions Clients Usually Ask"
-            accent="Before We Start"
+            title="Quick Answers For Hiring Managers"
+            accent="And For Clients Too"
             align="center"
           />
         </Reveal>

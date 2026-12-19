@@ -13,9 +13,10 @@ export function About() {
             accent="Systems That Businesses Can Actually Use"
           />
           <p className="lead-text">
-            I&apos;m a full-stack software engineer focused on building custom
-            software and AI-powered applications for businesses.
+            I&apos;m a full-stack software engineer with 2 years of experience,
+            focused on building custom software and AI-powered applications for businesses.
           </p>
+          <p className="body-copy">I spent 14 months in a product team at Weteck and now build live platforms for UK and Pakistan clients. I hold a BS Software Engineering from FAST-NUCES and am available for remote roles on UK or US hours.</p>
           <p className="body-copy">
             My approach starts with understanding how a business operates, what
             problem needs to be solved, and what the software actually needs to

@@ -8,7 +8,7 @@ export function Footer() {
           <Link href="/" className="wordmark footer__wordmark">
             Abdul Haseeb
           </Link>
-          <p className="footer__copy">Custom Business Software & AI Solutions</p>
+          <p className="footer__copy">Full-Stack Engineer · SaaS, Business Software & AI</p>
           <p className="footer__standout">
             Build better systems. Make better use of your data.
           </p>
@@ -16,8 +16,12 @@ export function Footer() {
         <div className="footer__group">
           <a href="/#work">Work</a>
           <a href="/#about">About</a>
+          <a href="/#experience">Experience</a>
           <a href="/#services">Services</a>
           <a href="/#contact">Contact</a>
+          <a href="/Abdul-Haseeb-Zubair-CV.pdf" download>
+            Download CV
+          </a>
         </div>
         <div className="footer__group">
           <a
